@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ANTON10 Notícias do São Paulo: notícias, jogos, bastidores, futebol feminino e novidades do Tricolor Paulista.">
+  <meta name="theme-color" content="#b51220">
+  <title>ANTON10 Notícias do São Paulo</title>
+  <style>
+    :root{--red:#c8102e;--dark:#111;--ink:#191919;--muted:#666;--line:#e8e8e8;--paper:#fff}
+    *{box-sizing:border-box} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f4f4f4;line-height:1.55}
+    a{color:inherit;text-decoration:none}.topline{height:5px;background:linear-gradient(90deg,#111 0 33%,#fff 33% 66%,#c8102e 66%)}
+    header{background:#111;color:#fff}.wrap{width:min(1120px,92%);margin:auto}
+    .brand{display:flex;align-items:center;gap:16px;padding:22px 0}
+    .crest{width:58px;height:58px;border:3px solid #fff;display:grid;place-items:center;font-weight:900;font-size:19px;transform:rotate(45deg);border-radius:4px}
+    .crest span{transform:rotate(-45deg)} .brand h1{margin:0;font-size:clamp(25px,5vw,38px);line-height:1;font-weight:900;letter-spacing:.5px}
+    .brand p{margin:7px 0 0;color:#ddd;font-size:12px;letter-spacing:2px;font-weight:bold}
+    nav{background:var(--red)} nav .wrap{display:flex;gap:0;overflow:auto}
+    nav a{color:white;padding:13px 16px;font-size:13px;font-weight:bold;white-space:nowrap}
+    nav a:hover{background:#9e0c22}
+    .ticker{background:#fff;border-bottom:1px solid var(--line);font-size:12px;padding:9px 0}
+    .ticker b{color:var(--red);margin-right:10px}
+    main{padding:26px 0 50px}.section-title{display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:20px}
+    .section-title:before{content:"";width:5px;height:22px;background:var(--red);display:block}
+    .hero{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;margin-bottom:30px}
+    .hero-main,.hero-side{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 3px 14px #0000000b}
+    .hero-main img{width:100%;height:300px;object-fit:cover;display:block}
+    .hero-copy{padding:20px}.tag{display:inline-block;background:#ffe8ec;color:#a20d25;padding:5px 9px;border-radius:4px;font-size:10px;font-weight:900;letter-spacing:.7px}
+    h2{line-height:1.2}.hero-copy h2{font-size:clamp(23px,3vw,34px);margin:12px 0}
+    .hero-copy p,.card p{color:var(--muted);margin:0}.hero-side{display:flex;flex-direction:column}
+    .side-item{display:grid;grid-template-columns:112px 1fr;gap:13px;padding:14px;border-bottom:1px solid var(--line);flex:1}
+    .side-item:last-child{border:0}.side-item img{width:112px;height:92px;object-fit:cover;border-radius:6px}
+    .side-item h3{font-size:16px;line-height:1.25;margin:5px 0}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border-radius:9px;overflow:hidden;box-shadow:0 3px 14px #0000000b}
+    .card img{width:100%;height:175px;object-fit:cover;display:block}
+    .card-copy{padding:16px}.card h3{margin:10px 0 8px;font-size:19px;line-height:1.25}
+    .meta{font-size:11px;color:#888;margin-top:12px}
+    .notice{background:#fff;border-left:4px solid var(--red);padding:15px 18px;margin:26px 0;border-radius:4px;color:#555;font-size:13px}
+    .about{background:#171717;color:#fff;padding:25px;border-radius:9px;margin-top:30px}
+    .about h2{margin:0 0 8px}.about p{color:#ddd;margin:0}
+    footer{background:#0b0b0b;color:#bbb;padding:25px 0;font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr}.hero-main img{height:230px}.hero-side{display:grid;grid-template-columns:1fr 1fr}.side-item{grid-template-columns:1fr;padding:10px}.side-item img{width:100%;height:110px}.side-item h3{font-size:14px}.grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:480px){.brand{padding:18px 0}.crest{width:48px;height:48px}.brand p{font-size:9px;letter-spacing:1px}.grid{grid-template-columns:1fr}.card img{height:205px}.hero-main img{height:200px}.hero-side{grid-template-columns:1fr}.side-item{grid-template-columns:100px 1fr}.side-item img{width:100px;height:85px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="wrap brand">
+      <div class="crest"><span>A10</span></div>
+      <div><h1>ANTON10</h1><p>NOTÍCIAS DO SÃO PAULO</p></div>
+    </div>
+  </header>
+  <nav><div class="wrap">
+    <a href="#inicio">INÍCIO</a><a href="#ultimas">ÚLTIMAS NOTÍCIAS</a><a href="#jogos">JOGOS</a><a href="#feminino">FUTEBOL FEMININO</a><a href="#sobre">SOBRE</a>
+  </div></nav>
+  <div class="ticker"><div class="wrap"><b>GIRO TRICOLOR</b> Informação, opinião e novidades do São Paulo Futebol Clube.</div></div>
+
+  <main class="wrap" id="inicio">
+    <h2 class="section-title">Destaque do Tricolor</h2>
+    <section class="hero">
+      <article class="hero-main">
+        <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=85" alt="Estádio de futebol iluminado">
+        <div class="hero-copy">
+          <span class="tag">PORTAL TRICOLOR</span>
+          <h2>As notícias do São Paulo começam aqui!</h2>
+          <p>Acompanhe novidades, bastidores, jogos, categorias de base e futebol feminino em um só lugar.</p>
+          <div class="meta">ANTON10 • NOTÍCIAS DO SÃO PAULO</div>
+        </div>
+      </article>
+      <aside class="hero-side">
+        <article class="side-item">
+          <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=500&q=80" alt="Bola em campo">
+          <div><span class="tag">JOGOS</span><h3>Agenda e cobertura das partidas</h3><p class="meta">Confira os próximos compromissos.</p></div>
+        </article>
+        <article class="side-item">
+          <img src="https://images.unsplash.com/photo-1574629810360-7efube?auto=format&fit=crop&w=500&q=80" alt="Campo de futebol">
+          <div><span class="tag">BASTIDORES</span><h3>O dia a dia do Tricolor</h3><p class="meta">Acompanhe as novidades do clube.</p></div>
+        </article>
+      </aside>
+    </section>
+
+    <section id="ultimas">
+      <h2 class="section-title">Últimas notícias</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=80" alt="Estádio de futebol">
+          <div class="card-copy"><span class="tag">CLUBE</span><h3>Notícias e informações do São Paulo</h3><p>Espaço para publicar atualizações confirmadas sobre o clube, elenco e comissão técnica.</p><div class="meta">ATUALIZE COM A DATA DA PUBLICAÇÃO</div></div>
+        </article>
+        <article class="card" id="jogos">
+          <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=800&q=80" alt="Partida de futebol">
+          <div class="card-copy"><span class="tag">FUTEBOL</span><h3>Jogos, resultados e análise</h3><p>Pré-jogo, resumo das partidas, desempenho e próximos desafios do Tricolor.</p><div class="meta">ATUALIZE COM A DATA DA PUBLICAÇÃO</div></div>
+        </article>
+        <article class="card" id="feminino">
+          <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=80" alt="Esporte em estádio">
+          <div class="card-copy"><span class="tag">FUTEBOL FEMININO</span><h3>As mulheres do São Paulo em campo</h3><p>Notícias, resultados e novidades da equipe feminina tricolor.</p><div class="meta">ATUALIZE COM A DATA DA PUBLICAÇÃO</div></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="notice"><strong>Importante:</strong> este portal é independente e dedicado à cobertura jornalística do São Paulo FC. Não é um site oficial do clube. Antes de publicar, confira os fatos, informe a data e dê crédito às imagens utilizadas.</div>
+
+    <section class="about" id="sobre">
+      <h2>Sobre o ANTON10</h2>
+      <p>O ANTON10 Notícias do São Paulo é um espaço independente para acompanhar o Tricolor Paulista. Nosso compromisso é compartilhar informação com responsabilidade e respeito aos torcedores.</p>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 ANTON10 NOTÍCIAS DO SÃO PAULO</span><span>Portal independente • São Paulo Futebol Clube</span></div></footer>
+</body>
+</html>
