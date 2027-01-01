@@ -1,1 +1,3 @@
+User-agent: *
+Allow: /
 Sitemap: https://an10nio.github.io/sitemap.xml
