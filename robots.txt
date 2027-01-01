@@ -1,4 +1,1 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://an10nio.github.io/anton10-noticias-Marque-Pu/sitemap.xml
+Sitemap: https://an10nio.github.io/sitemap.xml
